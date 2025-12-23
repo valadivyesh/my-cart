@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glowing Main</title>
+    <!-- <link rel="stylesheet" href="./Assets/css/bootstrap-icons.min.css"> -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="./Assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./Assets/css/bootstrap.min.css.map">
+    <link rel="stylesheet" href="./Assets/css/all.min.css">
+    <link rel="stylesheet" href="./Assets/webfonts/">
+    <link rel="stylesheet" href="./Assets/css/font.css ">
+    <link rel="stylesheet" href="./Assets/css/style.css">
+
+    <style>
+        .qty-btn {
+            width: 35px;
+            height: 35px;
+            border: none;
+            background: #000;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .delete-btn {
+            width: 35px;
+            height: 35px;
+            border: none;
+            background: #000;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .product-img {
+            width: 70px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="announcement-bar">
+            <div class="container">
+                <p class="mb-0 fw-medium">Free shipping on all U.S. orders $50+</p>
+            </div>
+        </div>
+
+        <!-- Navbar -->
+        <section>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid justify-content-start">
+                    <div class="collapse navbar-collapse" id="navbarNavDropdown" style="justify-content: flex-start;">
+                        <ul class="navbar-nav ">
+                            <li class="nav-item dropdown ">
+                                <a class="nav-link dropdown  " href="#" role="button" data-bs-toggle="dropdown "
+                                    aria-expanded="false">
+                                    HOME
+                                    <i class="bi bi-chevron-down"></i>
+                                    <div class="underline"></div>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown ">
+                                <a class="nav-link dropdown  " href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    SHOP
+                                    <i class="bi bi-chevron-down"></i>
+                                    <div class="underline"></div>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown  " href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    PRODUCT
+                                    <i class="bi bi-chevron-down"></i>
+                                    <div class="underline"></div>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown  " href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    PAGES
+                                    <i class="bi bi-chevron-down"></i>
+                                    <div class="underline"></div>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown  " href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    BLOG
+                                    <i class="bi bi-chevron-down"></i>
+                                    <div class="underline"></div>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                    <a class="navbar-brand mx-auto">
+                        <img src="./Assets/images/logo/logo-black-02.png" alt="Logo" class="logo-image">
+                    </a>
+
+                    <!-- <div class="icons d-flex flex-grow-1 justify-content-end">
+                        <i class="bi bi-search"></i>
+                        <i class="bi bi-person"></i>
+                        <i class="bi bi-heart"></i>
+                        <form class="d-flex ">
+                            <button type="button" class="btn position-relative"
+                                onclick='window.location = "./cart.html"'>
+                                <span>
+                                    <i class="bi bi-cart pb-5"></i>
+                                </span>
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                                    id="counter">
+                                    0
+                                </span>
+                            </button>
+                        </form>
+
+                    </div> -->
+                    <div class="icons d-flex align-items-center justify-content-end gap-3">
+                        <i class="bi bi-search"></i>
+                        <i class="bi bi-person"></i>
+                        <i class="bi bi-heart"></i>
+
+                        <button type="button" class="btn position-relative p-0"
+                            onclick='window.location = "./cart.html"'>
+                            <i class="bi bi-cart fs-5"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                                id="counter">
+                                0
+                            </span>
+                        </button>
+                    </div>
+
+                </div>
+            </nav>
+
+        </section>
+    </header>
+
+     <main>
+        <div class="breadcrumb-wrapper text-centrer">
+            <nav aria-label="breadcrumb text-center">
+                <ol class="breadcrumb pt-2">
+
+                </ol>
+            </nav>
+        </div>
+
+        <div class="shopping-cart">
+            <div class="container">
+                <div class="title">
+                    <h2 class="text-center mt-5">Shopping Cart</h2>
+                </div>
+                <div class="row">
+                    <table class="table align-middle text-center">
+                        <thead>
+                            <tr>
+                                <th scope="col">Product image</th>
+                                <th scope="col">product Name</th>
+                                <th scope="col">Quantity</th>
+                                <th scope="col"> Product price</th>
+                                <th scope="col"> Product Total </th>
+                                <th scope="col">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="cart-body"></tbody>
+
+                        <h4 class="mt-4">Grand Total: ₹ <span id="grand-total">0</span></h4>
+
+                        <a href="./index.html" class="btn btn-dark mt-3">Continue Shopping</a>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+
+
+    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> -->
+    <script src="./Assets/js/script.js"></script>
+    <script src="./Assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./Assets/js/script.js"></script>
+</body>
+
+</html>
